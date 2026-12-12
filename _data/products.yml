@@ -1,0 +1,186 @@
+# ---------------------------------------------------------------
+#  Every product on the site lives in this one file.
+#
+#  search:  the words used to build the Amazon UK search link.
+#  link:    OPTIONAL. Paste a direct product link here (for example the
+#           SiteStripe link Amazon gives you once you're approved) and the
+#           button uses it instead of the search link. Leave as "" otherwise.
+#
+#  Facts below come from manufacturer or retailer listings and the
+#  independent tests named in each guide (checked December 2026).
+#  Specs change, so re-check a listing before editing a fact here.
+# ---------------------------------------------------------------
+
+# ===== OBD2 scanners =====
+basic-wired-reader:
+  name: A basic wired OBD2 code reader
+  best_for: Reading and clearing engine warning lights on a budget
+  facts:
+    - Plugs straight into the OBD2 port, no phone or app needed
+    - Reads and clears engine (P-code) faults and usually shows some live data
+    - Typically the cheapest way in, often under £30
+  watch_out: Most only cover the engine. They won't read ABS, airbag or gearbox faults, or do service resets.
+  search: OBD2 code reader engine fault
+  link: ""
+
+carly:
+  name: Carly Universal Scanner
+  best_for: Phone-based diagnostics with an easy app
+  facts:
+    - Bluetooth adapter that works through the Carly app on your phone
+    - Reads and clears fault codes; paid packages add extras such as changing hidden car settings
+    - Auto Express rated it second in its 2026 OBD reader test, praising the app as easier than rivals
+  watch_out: The useful features sit behind a paid package that is priced per car brand or for all makes.
+  search: Carly universal OBD scanner
+  link: ""
+
+obdeleven:
+  name: OBDeleven
+  best_for: VW Group, BMW/MINI, Toyota/Lexus and Ford owners
+  facts:
+    - Bluetooth adapter with an app; basic code reading on any OBD2 car
+    - Detailed fault history and feature changes on the brands it specialises in
+    - Auto Express noted it is strongest on VW Group, BMW/MINI, Toyota/Lexus and Ford
+  watch_out: Unlocking the deeper features costs extra on top of the adapter.
+  search: OBDeleven
+  link: ""
+
+topdon-topscan:
+  name: TOPDON TopScan
+  best_for: Lots of data in a pocket-sized Bluetooth dongle
+  facts:
+    - Bluetooth adapter that works with a phone app
+    - More data and functions than basic readers, with paid upgrades available
+    - Auto Express placed it close behind Carly in its 2026 test
+  watch_out: Auto Express found the app confusing and slow. Check what the free tier covers before buying.
+  search: TOPDON TopScan OBD2
+  link: ""
+
+autel-mx808s:
+  name: Autel MaxiCheck MX808S
+  best_for: Mobile mechanics who need service resets and active tests
+  facts:
+    - 7-inch touchscreen tablet, OE-level diagnostics on 80+ makes (1996 onwards)
+    - 28+ service functions including oil reset, EPB, ABS bleed, SAS calibration and DPF regeneration
+    - Bidirectional active tests, plus coding and adaptations on supported cars
+  watch_out: Autel includes one year of free updates. Check the cost of renewing updates after that before you buy.
+  search: Autel MaxiCheck MX808S
+  link: ""
+
+# ===== Torque wrenches =====
+halfords-advanced-200:
+  name: Halfords Advanced torque wrench (40-200 Nm)
+  best_for: The most accurate all-rounder in the 2026 Auto Express test
+  facts:
+    - 40-200 Nm range, which covers wheel nuts and most suspension bolts
+    - Measured 99.3% accurate in Auto Express's 2026 test, the best of the group
+    - Smooth ratchet and a clear setting window
+  watch_out: Comes in a foam insert rather than a hard case, and it's one of the pricier options.
+  search: Halfords Advanced torque wrench 1/2
+  link: ""
+
+kielder-kwt-208:
+  name: Kielder KWT-208-03 Professional
+  best_for: A wider range that reaches lower torque settings
+  facts:
+    - 1/2-inch drive, 20-220 Nm
+    - Measured 97.3% accurate in Auto Express's 2026 test, where it came third overall
+    - The 20 Nm low end is useful for smaller fasteners
+  watch_out: Auto Express found the case flimsy and noticed some slack in the ratchet.
+  search: Kielder KWT-208-03 torque wrench
+  link: ""
+
+draper-expert-torque:
+  name: Draper Expert ratchet torque wrench (60-340 Nm)
+  best_for: Big fasteners such as hub nuts and subframe bolts
+  facts:
+    - 1/2-inch drive, 60-340 Nm
+    - Measured 98.5% accurate and consistent in Auto Express's 2026 test
+  watch_out: It only measures tightening clockwise, so it won't help with left-hand threads.
+  search: Draper Expert torque wrench 1/2 60-340
+  link: ""
+
+sealey-premier-micrometer:
+  name: Sealey Premier calibrated micrometer torque wrench (60-330 Nm)
+  best_for: Heavy jobs on vans and larger cars
+  facts:
+    - 1/2-inch square drive, 60-330 Nm, sold as calibrated
+    - Measured 98.6% accurate in Auto Express's 2026 test
+  watch_out: Auto Express found it hard to wind up to the top of its range.
+  search: Sealey Premier calibrated micrometer torque wrench 60-330
+  link: ""
+
+# ===== Jump starters =====
+noco-gb40:
+  name: NOCO Boost Plus GB40
+  best_for: Most petrol cars and small diesels
+  facts:
+    - 1000 A peak lithium jump starter
+    - Rated for petrol engines up to 6.0 litres and diesels up to 3.0 litres
+    - Spark-proof, reverse-polarity protected clamps; built-in LED torch and USB charging port
+  watch_out: Not enough for big diesel vans or 4x4s. Look at the GB70 for those.
+  search: NOCO GB40 jump starter
+  link: ""
+
+noco-gb70:
+  name: NOCO Boost HD GB70
+  best_for: Mobile mechanics and diesel vans
+  facts:
+    - 2000 A peak, rated for petrol up to 8.0 litres and diesel up to 6.0 litres
+    - 56 Wh lithium battery with USB-C input and USB-A output
+    - 400-lumen LED torch
+  watch_out: Bigger and heavier than the GB40, and roughly double the price.
+  search: NOCO GB70 jump starter
+  link: ""
+
+draper-jump-inflator:
+  name: Draper lithium jump starter and tyre inflator
+  best_for: One box for flat batteries and soft tyres
+  facts:
+    - 12,000 mAh lithium pack with a built-in tyre inflator
+    - Colour screen, 3-mode LED light, USB-C and two USB-A ports
+    - Came top in Auto Express's 2026 jump starter and inflator test
+  watch_out: The jump leads are short (about 17 cm), so check you can reach the battery on your car.
+  search: Draper lithium jump starter tyre inflator
+  link: ""
+
+# ===== Socket sets =====
+sealey-ak692:
+  name: Sealey AK692 3/8-inch WallDrive DuoMetric set (45 pieces)
+  best_for: The everyday 3/8-inch set most car jobs need
+  facts:
+    - 3/8-inch drive, 6-point WallDrive sockets that grip the flats of the nut, not the corners
+    - Metric and imperial sizes in one set
+  watch_out: 3/8-inch only, so you'll still want a 1/2-inch set for wheel nuts and big bolts.
+  search: Sealey AK692 socket set
+  link: ""
+
+sealey-ak7981:
+  name: Sealey AK7981 WallDrive set (172 pieces)
+  best_for: One case that covers all three drive sizes
+  facts:
+    - 1/4, 3/8 and 1/2-inch drive in one case
+    - 6-point WallDrive sockets
+  watch_out: A big case to carry around. Check the size list covers the deep sockets you use most.
+  search: Sealey AK7981 socket set
+  link: ""
+
+halfords-advanced-150:
+  name: Halfords Advanced 150-piece socket and spanner set
+  best_for: Starter kit with spanners included
+  facts:
+    - Sockets and combination spanners in one case, made from chrome vanadium
+    - Halfords Advanced tools carry a lifetime guarantee, and there's a store in most UK towns for swaps
+  watch_out: Mainly sold through Halfords rather than Amazon, so the Amazon button may show alternatives.
+  search: Halfords Advanced 150 piece socket spanner set
+  link: ""
+
+sealey-ak693:
+  name: Sealey AK693 1/2-inch WallDrive DuoMetric set (32 pieces)
+  best_for: Adding 1/2-inch drive to an existing 3/8-inch kit
+  facts:
+    - 1/2-inch drive, 6-point WallDrive sockets
+    - Metric and imperial sizes
+  watch_out: Pair it with a breaker bar for seized wheel nuts. The ratchet isn't designed for that.
+  search: Sealey AK693 socket set
+  link: ""

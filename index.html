@@ -1,0 +1,24 @@
+---
+title: Honest car tool guides for the UK
+description: Plain-English buying guides for car tools in the UK, for DIYers and mobile mechanics. Researched from manufacturer specs and independent tests.
+---
+<section class="hero">
+  <h1>Car tools, explained without the hype.</h1>
+  <p>Plain-English buying guides for UK DIYers and mobile mechanics. We tell you what actually matters, what to avoid, and which options are worth a closer look.</p>
+</section>
+
+<h2>Start here</h2>
+<div class="cards">
+{% assign guides = site.pages | where_exp: "p", "p.path contains 'guides/'" | where_exp: "p", "p.order" | sort: "order" %}
+{% for g in guides %}
+  <a class="card" href="{{ g.url | relative_url }}">
+    <h3>{{ g.title | split: ' - ' | first }}</h3>
+    <p>{{ g.description }}</p>
+  </a>
+{% endfor %}
+</div>
+
+<h2>Why trust these guides?</h2>
+<p>We don't pretend to have tested every tool in a lab. Each guide is built from manufacturer specifications, UK retailer listings and published independent tests, which we name and link to. Where we're not sure, we say so. We'd rather you buy the right tool than the most expensive one. <a href="{{ '/how-we-research/' | relative_url }}">Read how we research</a>.</p>
+
+{% include shop-promo.html %}
