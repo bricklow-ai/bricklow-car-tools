@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chrisroberttaylor1984.github.io/bricklow-car-tools/sitemap.xml
