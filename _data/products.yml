@@ -2,6 +2,14 @@
 #  Every product on the site lives in this one file.
 #
 #  search:  the words used to build the Amazon UK search link.
+#  icon/kind: the drawing and small label shown on the product card.
+#  retailer: OPTIONAL. "halfords" for items Amazon doesn't sell (button goes to Halfords).
+#  icon/kind: the drawing and small label shown on the product card.
+#  retailer: OPTIONAL. "halfords" for items Amazon doesn't sell (button goes to Halfords).
+#  icon/kind: the drawing and small label shown on the product card.
+#  retailer: OPTIONAL. "halfords" for items Amazon doesn't sell (button goes to Halfords).
+#  icon/kind: the drawing and small label shown on the product card.
+#  retailer: OPTIONAL. "halfords" for items Amazon doesn't sell (button goes to Halfords).
 #  link:    OPTIONAL. Paste a direct product link here (for example the
 #           SiteStripe link Amazon gives you once you're approved) and the
 #           button uses it instead of the search link. Leave as "" otherwise.
@@ -13,6 +21,14 @@
 
 # ===== OBD2 scanners =====
 basic-wired-reader:
+  icon: obd
+  kind: OBD2 scanner
+  icon: obd
+  kind: OBD2 scanner
+  icon: obd
+  kind: OBD2 scanner
+  icon: obd
+  kind: OBD2 scanner
   name: A basic wired OBD2 code reader
   best_for: Reading and clearing engine warning lights on a budget
   facts:
@@ -24,6 +40,14 @@ basic-wired-reader:
   link: ""
 
 carly:
+  icon: obd
+  kind: OBD2 scanner
+  icon: obd
+  kind: OBD2 scanner
+  icon: obd
+  kind: OBD2 scanner
+  icon: obd
+  kind: OBD2 scanner
   name: Carly Universal Scanner
   best_for: Phone-based diagnostics with an easy app
   facts:
@@ -35,6 +59,14 @@ carly:
   link: ""
 
 obdeleven:
+  icon: obd
+  kind: OBD2 scanner
+  icon: obd
+  kind: OBD2 scanner
+  icon: obd
+  kind: OBD2 scanner
+  icon: obd
+  kind: OBD2 scanner
   name: OBDeleven
   best_for: VW Group, BMW/MINI, Toyota/Lexus and Ford owners
   facts:
@@ -46,6 +78,14 @@ obdeleven:
   link: ""
 
 topdon-topscan:
+  icon: obd
+  kind: OBD2 scanner
+  icon: obd
+  kind: OBD2 scanner
+  icon: obd
+  kind: OBD2 scanner
+  icon: obd
+  kind: OBD2 scanner
   name: TOPDON TopScan
   best_for: Lots of data in a pocket-sized Bluetooth dongle
   facts:
@@ -57,6 +97,14 @@ topdon-topscan:
   link: ""
 
 autel-mx808s:
+  icon: obd
+  kind: OBD2 scanner
+  icon: obd
+  kind: OBD2 scanner
+  icon: obd
+  kind: OBD2 scanner
+  icon: obd
+  kind: OBD2 scanner
   name: Autel MaxiCheck MX808S
   best_for: Mobile mechanics who need service resets and active tests
   facts:
@@ -69,6 +117,18 @@ autel-mx808s:
 
 # ===== Torque wrenches =====
 halfords-advanced-200:
+  icon: wrench
+  kind: Torque wrench
+  retailer: halfords
+  icon: wrench
+  kind: Torque wrench
+  retailer: halfords
+  icon: wrench
+  kind: Torque wrench
+  retailer: halfords
+  icon: wrench
+  kind: Torque wrench
+  retailer: halfords
   name: Halfords Advanced torque wrench (40-200 Nm)
   best_for: The most accurate all-rounder in the 2026 Auto Express test
   facts:
@@ -80,6 +140,14 @@ halfords-advanced-200:
   link: ""
 
 kielder-kwt-208:
+  icon: wrench
+  kind: Torque wrench
+  icon: wrench
+  kind: Torque wrench
+  icon: wrench
+  kind: Torque wrench
+  icon: wrench
+  kind: Torque wrench
   name: Kielder KWT-208-03 Professional
   best_for: A wider range that reaches lower torque settings
   facts:
@@ -91,6 +159,14 @@ kielder-kwt-208:
   link: ""
 
 draper-expert-torque:
+  icon: wrench
+  kind: Torque wrench
+  icon: wrench
+  kind: Torque wrench
+  icon: wrench
+  kind: Torque wrench
+  icon: wrench
+  kind: Torque wrench
   name: Draper Expert ratchet torque wrench (60-340 Nm)
   best_for: Big fasteners such as hub nuts and subframe bolts
   facts:
@@ -101,6 +177,14 @@ draper-expert-torque:
   link: ""
 
 sealey-premier-micrometer:
+  icon: wrench
+  kind: Torque wrench
+  icon: wrench
+  kind: Torque wrench
+  icon: wrench
+  kind: Torque wrench
+  icon: wrench
+  kind: Torque wrench
   name: Sealey Premier calibrated micrometer torque wrench (60-330 Nm)
   best_for: Heavy jobs on vans and larger cars
   facts:
@@ -112,6 +196,14 @@ sealey-premier-micrometer:
 
 # ===== Jump starters =====
 noco-gb40:
+  icon: jump
+  kind: Jump starter
+  icon: jump
+  kind: Jump starter
+  icon: jump
+  kind: Jump starter
+  icon: jump
+  kind: Jump starter
   name: NOCO Boost Plus GB40
   best_for: Most petrol cars and small diesels
   facts:
@@ -123,6 +215,14 @@ noco-gb40:
   link: ""
 
 noco-gb70:
+  icon: jump
+  kind: Jump starter
+  icon: jump
+  kind: Jump starter
+  icon: jump
+  kind: Jump starter
+  icon: jump
+  kind: Jump starter
   name: NOCO Boost HD GB70
   best_for: Mobile mechanics and diesel vans
   facts:
@@ -134,6 +234,14 @@ noco-gb70:
   link: ""
 
 draper-jump-inflator:
+  icon: jump
+  kind: Jump starter
+  icon: jump
+  kind: Jump starter
+  icon: jump
+  kind: Jump starter
+  icon: jump
+  kind: Jump starter
   name: Draper lithium jump starter and tyre inflator
   best_for: One box for flat batteries and soft tyres
   facts:
@@ -146,6 +254,14 @@ draper-jump-inflator:
 
 # ===== Socket sets =====
 sealey-ak692:
+  icon: socket
+  kind: Socket set
+  icon: socket
+  kind: Socket set
+  icon: socket
+  kind: Socket set
+  icon: socket
+  kind: Socket set
   name: Sealey AK692 3/8-inch WallDrive DuoMetric set (45 pieces)
   best_for: The everyday 3/8-inch set most car jobs need
   facts:
@@ -156,6 +272,14 @@ sealey-ak692:
   link: ""
 
 sealey-ak7981:
+  icon: socket
+  kind: Socket set
+  icon: socket
+  kind: Socket set
+  icon: socket
+  kind: Socket set
+  icon: socket
+  kind: Socket set
   name: Sealey AK7981 WallDrive set (172 pieces)
   best_for: One case that covers all three drive sizes
   facts:
@@ -166,6 +290,18 @@ sealey-ak7981:
   link: ""
 
 halfords-advanced-150:
+  icon: socket
+  kind: Socket set
+  retailer: halfords
+  icon: socket
+  kind: Socket set
+  retailer: halfords
+  icon: socket
+  kind: Socket set
+  retailer: halfords
+  icon: socket
+  kind: Socket set
+  retailer: halfords
   name: Halfords Advanced 150-piece socket and spanner set
   best_for: Starter kit with spanners included
   facts:
@@ -176,6 +312,14 @@ halfords-advanced-150:
   link: ""
 
 sealey-ak693:
+  icon: socket
+  kind: Socket set
+  icon: socket
+  kind: Socket set
+  icon: socket
+  kind: Socket set
+  icon: socket
+  kind: Socket set
   name: Sealey AK693 1/2-inch WallDrive DuoMetric set (32 pieces)
   best_for: Adding 1/2-inch drive to an existing 3/8-inch kit
   facts:
