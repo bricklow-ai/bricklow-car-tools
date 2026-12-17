@@ -8,6 +8,8 @@ tagline: Honest, research-based tool guides for UK DIYers and mobile mechanics
 description: Plain-English buying guides for car tools in the UK. OBD2 scanners, torque wrenches, jump starters and socket sets, researched from manufacturer specs and independent tests.
 brand: Bricklow AI
 lang: en-GB
+theme_color: "#c2410c"
+theme_deep: "#7c2d12"
 
 # Your Amazon Associates UK tracking ID, e.g. "bricklow-21".
 # Leave it as "" until Amazon approves you. Once you paste it in,
@@ -32,7 +34,7 @@ plugins:
 
 defaults:
   - scope: { path: "guides" }
-    values: { layout: guide }
+    values: { layout: guide, full: true }
   - scope: { path: "" }
     values: { layout: default }
 
