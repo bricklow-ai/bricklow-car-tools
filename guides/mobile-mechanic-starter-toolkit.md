@@ -3,6 +3,7 @@ title: Starting as a mobile mechanic in the UK - the tools to buy first
 category: Mobile mechanics
 description: A practical, budget-aware list of the first tools a new UK mobile mechanic needs, and what can wait.
 updated: 2026-12-12
+icon: toolbox
 order: 5
 ---
 

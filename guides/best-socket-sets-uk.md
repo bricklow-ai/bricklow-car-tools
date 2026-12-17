@@ -3,6 +3,7 @@ title: Best socket sets for car work in the UK (2026) - drive sizes, 6-point and
 category: Hand tools
 description: How to choose a socket set for DIY car maintenance or a mobile mechanic van, explained without the jargon.
 updated: 2026-12-12
+icon: socket
 order: 4
 ---
 
@@ -45,6 +46,8 @@ If you only buy one, 3/8-inch is the most useful for car work.
 **A case that actually holds the sockets.** A van case that spills everything when you open it soon becomes a box of loose tools.
 
 ## Options worth shortlisting
+
+{% include compare.html ids="sealey-ak7981|halfords-advanced-150|sealey-ak692|sealey-ak693" labels="One case, all three drives|Includes spanners|Best 3/8-inch set|Add 1/2-inch drive" %}
 
 {% include product.html id="sealey-ak7981" label="One case, all three drives" %}
 

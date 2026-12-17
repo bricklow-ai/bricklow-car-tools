@@ -3,6 +3,7 @@ title: Best jump starters in the UK (2026) - how much power do you really need?
 category: Batteries
 description: Choose a lithium jump starter that will actually start your car or van, with honest notes on peak amps, engine size and safety features.
 updated: 2026-12-12
+icon: jump
 order: 3
 ---
 
@@ -41,6 +42,8 @@ The more useful figure is the **engine size rating**, which many brands give in 
 Buy from a known brand or a UK retailer. Cheap lithium packs with no safety certification are the ones that end up in the news.
 
 ## Options worth shortlisting
+
+{% include compare.html ids="noco-gb40|noco-gb70|draper-jump-inflator" labels="Best for most cars|Best for vans and pros|Jump starter plus inflator" %}
 
 {% include product.html id="noco-gb40" label="Best for most cars" %}
 

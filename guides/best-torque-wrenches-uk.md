@@ -3,6 +3,7 @@ title: Best torque wrenches in the UK (2026) - accuracy, range and what size you
 category: Hand tools
 description: How to choose a torque wrench for wheel nuts, suspension and engine work, with picks based on the 2026 Auto Express accuracy test.
 updated: 2026-12-12
+icon: wrench
 order: 2
 ---
 
@@ -46,6 +47,8 @@ These are typical figures only. Always use the figure for your vehicle from the 
 ## Options worth shortlisting
 
 All the accuracy figures below come from the [Auto Express 2026 torque wrench test](https://www.autoexpress.co.uk/product-group-tests/84791/best-torque-wrenches), which checked each wrench 15 times on a calibrated test rig.
+
+{% include compare.html ids="halfords-advanced-200|kielder-kwt-208|draper-expert-torque|sealey-premier-micrometer" labels="Most accurate in test|Wider range|For big bolts| " %}
 
 {% include product.html id="halfords-advanced-200" label="Most accurate in test" %}
 

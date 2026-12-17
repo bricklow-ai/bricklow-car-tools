@@ -3,6 +3,7 @@ title: Best OBD2 scanners in the UK (2026) - which type do you actually need?
 category: Diagnostics
 description: A plain-English guide to OBD2 scanners for UK drivers and mobile mechanics, from £20 code readers to tablets that do service resets.
 updated: 2026-12-12
+icon: obd
 order: 1
 ---
 
@@ -43,6 +44,8 @@ The hard part isn't finding a scanner. It's working out which of three very diff
 **Your car's make.** Some tools are much better on certain brands. OBDeleven, for example, is strongest on VW Group, BMW/MINI, Toyota/Lexus and Ford.
 
 ## Options worth shortlisting
+
+{% include compare.html ids="basic-wired-reader|carly|obdeleven|topdon-topscan|autel-mx808s" labels="Cheapest|Easiest phone app|Best for VW, BMW, Toyota, Ford| |Best for mobile mechanics" %}
 
 {% include product.html id="basic-wired-reader" label="Cheapest" %}
 
