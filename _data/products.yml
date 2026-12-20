@@ -3,6 +3,7 @@
 #
 #  search:  the words used to build the Amazon UK search link.
 #  icon/kind: the drawing and small label shown on the product card.
+#  photo/photo_alt/photo_by/photo_slug: the Unsplash photo on the card (see Photo credits page).
 #  retailer: OPTIONAL. "halfords" for items Amazon doesn't sell (button goes to Halfords).
 #  icon/kind: the drawing and small label shown on the product card.
 #  retailer: OPTIONAL. "halfords" for items Amazon doesn't sell (button goes to Halfords).
@@ -21,6 +22,10 @@
 
 # ===== OBD2 scanners =====
 basic-wired-reader:
+  photo: "1625047509248-ec889cbff17f"
+  photo_alt: "A mechanic leaning over an open car engine bay"
+  photo_by: "Kate Ibragimova"
+  photo_slug: "mechanic-inspecting-car-engine-bEGTsOCnHro"
   icon: obd
   kind: OBD2 scanner
   icon: obd
@@ -40,6 +45,10 @@ basic-wired-reader:
   link: ""
 
 carly:
+  photo: "1659772338517-0f2b6a1d66e8"
+  photo_alt: "A driver sitting in a car looking at the dashboard screen"
+  photo_by: "I'M ZION"
+  photo_slug: "a-person-driving-a-car-vahkpVky3rA"
   icon: obd
   kind: OBD2 scanner
   icon: obd
@@ -59,6 +68,10 @@ carly:
   link: ""
 
 obdeleven:
+  photo: "1658351354155-e854d19233e0"
+  photo_alt: "A car service bay lit in blue with a laptop on a trolley"
+  photo_by: "Peter Poluch"
+  photo_slug: "a-room-with-a-laptop-and-other-equipment-GPoQ5dZCpeY"
   icon: obd
   kind: OBD2 scanner
   icon: obd
@@ -78,6 +91,10 @@ obdeleven:
   link: ""
 
 topdon-topscan:
+  photo: "1795575634750-46c8603d895d"
+  photo_alt: "Hands checking under the bonnet of a car"
+  photo_by: "Erik Mclean"
+  photo_slug: "person-wiping-car-engine-with-cloth-BNUXcawAJRo"
   icon: obd
   kind: OBD2 scanner
   icon: obd
@@ -97,6 +114,10 @@ topdon-topscan:
   link: ""
 
 autel-mx808s:
+  photo: "1623682783900-fea916dcba74"
+  photo_alt: "Hands using a touchscreen diagnostic tablet"
+  photo_by: "Edoardo Cuoghi"
+  photo_slug: "person-playing-game-on-black-laptop-computer-g5nquYyJMEA"
   icon: obd
   kind: OBD2 scanner
   icon: obd
@@ -117,6 +138,10 @@ autel-mx808s:
 
 # ===== Torque wrenches =====
 halfords-advanced-200:
+  photo: "1795575634504-502d5001d22c"
+  photo_alt: "Gloved hands tightening wheel nuts on a steel wheel"
+  photo_by: "Erik Mclean"
+  photo_slug: "person-tightening-lug-nut-on-car-wheel-FDROenrVQ7I"
   icon: wrench
   kind: Torque wrench
   retailer: halfords
@@ -140,6 +165,10 @@ halfords-advanced-200:
   link: ""
 
 kielder-kwt-208:
+  photo: "1795575634521-13863811118a"
+  photo_alt: "Hands using a ratchet and extension on wheel nuts"
+  photo_by: "Erik Mclean"
+  photo_slug: "person-using-wrench-on-car-wheel-ivDY7OGdBs4"
   icon: wrench
   kind: Torque wrench
   icon: wrench
@@ -159,6 +188,10 @@ kielder-kwt-208:
   link: ""
 
 draper-expert-torque:
+  photo: "1620707044570-c0dc1576bedd"
+  photo_alt: "A mechanic kneeling to work on a car wheel"
+  photo_by: "Steward Masweneng"
+  photo_slug: "person-in-black-pants-standing-beside-blue-car-leylkgDXvVM"
   icon: wrench
   kind: Torque wrench
   icon: wrench
@@ -177,6 +210,10 @@ draper-expert-torque:
   link: ""
 
 sealey-premier-micrometer:
+  photo: "1645445522156-9ac06bc7a767"
+  photo_alt: "A mechanic in gloves fitting a car tyre in a workshop"
+  photo_by: "Jimmy Nilsson Masth"
+  photo_slug: "a-man-working-on-a-tire-in-a-garage-9uHal2Dd9aE"
   icon: wrench
   kind: Torque wrench
   icon: wrench
@@ -196,6 +233,10 @@ sealey-premier-micrometer:
 
 # ===== Jump starters =====
 noco-gb40:
+  photo: "1666148647370-8730124d1376"
+  photo_alt: "An open car engine bay"
+  photo_by: "Alejandro camero"
+  photo_slug: "the-engine-of-a-car-S-IlkDWk0qA"
   icon: jump
   kind: Jump starter
   icon: jump
@@ -215,6 +256,10 @@ noco-gb40:
   link: ""
 
 noco-gb70:
+  photo: "1767990495521-95cceb571125"
+  photo_alt: "A close-up of a car engine bay with wiring and battery parts"
+  photo_by: "Bernd Dittrich"
+  photo_slug: "electric-car-engine-with-visible-wiring-and-battery-components-lGrYPbLF4p4"
   icon: jump
   kind: Jump starter
   icon: jump
@@ -234,6 +279,10 @@ noco-gb70:
   link: ""
 
 draper-jump-inflator:
+  photo: "1706899963791-519e86a93c1d"
+  photo_alt: "An older car with its bonnet open and leads on the battery"
+  photo_by: "Donovan Silva"
+  photo_slug: "a-close-up-of-the-front-of-a-car-with-its-hood-open-9SCxAIvIMAE"
   icon: jump
   kind: Jump starter
   icon: jump
@@ -254,6 +303,10 @@ draper-jump-inflator:
 
 # ===== Socket sets =====
 sealey-ak692:
+  photo: "1708716334127-251478e5ff37"
+  photo_alt: "A ratchet and chrome sockets on a white surface"
+  photo_by: "Barry A"
+  photo_slug: "a-group-of-metal-objects-on-a-white-surface-fesy7qfLpts"
   icon: socket
   kind: Socket set
   icon: socket
@@ -272,6 +325,10 @@ sealey-ak692:
   link: ""
 
 sealey-ak7981:
+  photo: "1791559498459-f8d6dfcf9b67"
+  photo_alt: "Rows of chrome sockets lined up on rails"
+  photo_by: "Danielle-Claude Bélanger"
+  photo_slug: "chrome-socket-wrench-heads-on-rails-yULLNDpatrc"
   icon: socket
   kind: Socket set
   icon: socket
@@ -290,6 +347,10 @@ sealey-ak7981:
   link: ""
 
 halfords-advanced-150:
+  photo: "1789286970297-a9adfedc019e"
+  photo_alt: "Hands taking spanners out of a roll-up tool kit at the roadside"
+  photo_by: "Egor Myznik"
+  photo_slug: "person-organizing-tools-in-pouch--nMwlXDzqLo"
   icon: socket
   kind: Socket set
   retailer: halfords
@@ -312,6 +373,10 @@ halfords-advanced-150:
   link: ""
 
 sealey-ak693:
+  photo: "1599256631012-9c2b32bfa8bc"
+  photo_alt: "A close-up of sockets laid out in a tool case"
+  photo_by: "Nina Mercado"
+  photo_slug: "silver-and-black-round-coins-5Y8NrzPya-w"
   icon: socket
   kind: Socket set
   icon: socket
