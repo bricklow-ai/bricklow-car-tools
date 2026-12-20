@@ -4,6 +4,10 @@ category: Mobile mechanics
 description: A practical, budget-aware list of the first tools a new UK mobile mechanic needs, and what can wait.
 updated: 2026-12-12
 icon: toolbox
+hero: "1760310936486-4dd450aab2a8"
+hero_alt: "A home workshop with tools hung on the wall above a workbench"
+hero_by: "camera obscura"
+hero_slug: "workshop-wall-with-tools-and-workbench-v-LAxH7JSzI"
 order: 5
 ---
 

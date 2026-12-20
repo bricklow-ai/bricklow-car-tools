@@ -4,6 +4,10 @@ category: Batteries
 description: Choose a lithium jump starter that will actually start your car or van, with honest notes on peak amps, engine size and safety features.
 updated: 2026-12-12
 icon: jump
+hero: "1607345374494-b52d50e7d84a"
+hero_alt: "A car with a flat battery waiting at the roadside on a snowy day"
+hero_by: "Toa Heftiba"
+hero_slug: "man-in-brown-jacket-standing-beside-red-car-on-snow-covered-ground-during-daytime-uOeUCnSIvAg"
 order: 3
 ---
 

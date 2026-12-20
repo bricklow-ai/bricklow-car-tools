@@ -4,6 +4,10 @@ category: Hand tools
 description: How to choose a torque wrench for wheel nuts, suspension and engine work, with picks based on the 2026 Auto Express accuracy test.
 updated: 2026-12-12
 icon: wrench
+hero: "1676018366904-c083ed678e60"
+hero_alt: "A mechanic working at a bench in a home garage"
+hero_by: "Kato Blackmore"
+hero_slug: "a-man-working-on-a-machine-in-a-garage-KhF58h0hTbc"
 order: 2
 ---
 

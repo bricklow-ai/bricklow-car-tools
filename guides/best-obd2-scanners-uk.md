@@ -4,6 +4,10 @@ category: Diagnostics
 description: A plain-English guide to OBD2 scanners for UK drivers and mobile mechanics, from £20 code readers to tablets that do service resets.
 updated: 2026-12-12
 icon: obd
+hero: "1791508725103-c0c3c4185721"
+hero_alt: "A bright, modern car repair workshop with a mechanic at a workbench"
+hero_by: "Wenhao Wang"
+hero_slug: "mechanic-using-laptop-in-repair-shop-wmiNQQ9mj6c"
 order: 1
 ---
 

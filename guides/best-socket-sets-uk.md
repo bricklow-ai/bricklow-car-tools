@@ -4,6 +4,10 @@ category: Hand tools
 description: How to choose a socket set for DIY car maintenance or a mobile mechanic van, explained without the jargon.
 updated: 2026-12-12
 icon: socket
+hero: "1672659605632-895c18f09563"
+hero_alt: "An open socket set case with a ratchet on a workshop floor"
+hero_by: "LouisMoto"
+hero_slug: "a-tool-kit-with-tools-in-it-sitting-on-a-table-m4XS2ACf85k"
 order: 4
 ---
 
