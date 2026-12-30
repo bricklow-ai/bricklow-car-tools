@@ -11,6 +11,8 @@
 #  retailer: OPTIONAL. "halfords" for items Amazon doesn't sell (button goes to Halfords).
 #  icon/kind: the drawing and small label shown on the product card.
 #  retailer: OPTIONAL. "halfords" for items Amazon doesn't sell (button goes to Halfords).
+#  asin:    OPTIONAL. The 10-character Amazon product code. The button then opens
+#           that exact product page, with the Associates tag added for you.
 #  link:    OPTIONAL. Paste a direct product link here (for example the
 #           SiteStripe link Amazon gives you once you're approved) and the
 #           button uses it instead of the search link. Leave as "" otherwise.
@@ -65,6 +67,7 @@ carly:
     - Auto Express rated it second in its 2026 OBD reader test, praising the app as easier than rivals
   watch_out: The useful features sit behind a paid package that is priced per car brand or for all makes.
   search: Carly universal OBD scanner
+  asin: "B07W4X6KFL"
   link: ""
 
 obdeleven:
@@ -111,6 +114,7 @@ topdon-topscan:
     - Auto Express placed it close behind Carly in its 2026 test
   watch_out: Auto Express found the app confusing and slow. Check what the free tier covers before buying.
   search: TOPDON TopScan OBD2
+  asin: "B0C3QQYQ1B"
   link: ""
 
 autel-mx808s:
@@ -134,6 +138,7 @@ autel-mx808s:
     - Bidirectional active tests, plus coding and adaptations on supported cars
   watch_out: Autel includes one year of free updates. Check the cost of renewing updates after that before you buy.
   search: Autel MaxiCheck MX808S
+  asin: "B0BTBSZGMB"
   link: ""
 
 # ===== Torque wrenches =====
@@ -162,7 +167,7 @@ halfords-advanced-200:
     - Smooth ratchet and a clear setting window
   watch_out: Comes in a foam insert rather than a hard case, and it's one of the pricier options.
   search: Halfords Advanced torque wrench 1/2
-  link: ""
+  link: "https://www.halfords.com/tools/hand-tools/spanners-and-wrenches/halfords-advanced-torque-wrench-model-200-488711.html"
 
 kielder-kwt-208:
   photo: "1795575634521-13863811118a"
@@ -229,6 +234,7 @@ sealey-premier-micrometer:
     - Measured 98.6% accurate in Auto Express's 2026 test
   watch_out: Auto Express found it hard to wind up to the top of its range.
   search: Sealey Premier calibrated micrometer torque wrench 60-330
+  asin: "B08BWXC9WM"
   link: ""
 
 # ===== Jump starters =====
@@ -253,6 +259,7 @@ noco-gb40:
     - Spark-proof, reverse-polarity protected clamps; built-in LED torch and USB charging port
   watch_out: Not enough for big diesel vans or 4x4s. Look at the GB70 for those.
   search: NOCO GB40 jump starter
+  asin: "B015TKUPIC"
   link: ""
 
 noco-gb70:
@@ -276,6 +283,7 @@ noco-gb70:
     - 400-lumen LED torch
   watch_out: Bigger and heavier than the GB40, and roughly double the price.
   search: NOCO GB70 jump starter
+  asin: "B016UG6PWE"
   link: ""
 
 draper-jump-inflator:
@@ -299,6 +307,7 @@ draper-jump-inflator:
     - Came top in Auto Express's 2026 jump starter and inflator test
   watch_out: The jump leads are short (about 17 cm), so check you can reach the battery on your car.
   search: Draper lithium jump starter tyre inflator
+  asin: "B0DGQTSMMZ"
   link: ""
 
 # ===== Socket sets =====
@@ -322,6 +331,7 @@ sealey-ak692:
     - Metric and imperial sizes in one set
   watch_out: 3/8-inch only, so you'll still want a 1/2-inch set for wheel nuts and big bolts.
   search: Sealey AK692 socket set
+  asin: "B000O8Y8HO"
   link: ""
 
 sealey-ak7981:
@@ -344,6 +354,7 @@ sealey-ak7981:
     - 6-point WallDrive sockets
   watch_out: A big case to carry around. Check the size list covers the deep sockets you use most.
   search: Sealey AK7981 socket set
+  asin: "B0BVFZG7TD"
   link: ""
 
 halfords-advanced-150:
@@ -368,9 +379,9 @@ halfords-advanced-150:
   facts:
     - Sockets and combination spanners in one case, made from chrome vanadium
     - Halfords Advanced tools carry a lifetime guarantee, and there's a store in most UK towns for swaps
-  watch_out: Mainly sold through Halfords rather than Amazon, so the Amazon button may show alternatives.
+  watch_out: Sold by Halfords rather than Amazon, so the button here takes you to the Halfords website.
   search: Halfords Advanced 150 piece socket spanner set
-  link: ""
+  link: "https://www.halfords.com/tools/hand-tools/socket-sets/halfords-advanced-150-pc-socket-and-spanner-set-735906.html"
 
 sealey-ak693:
   photo: "1599256631012-9c2b32bfa8bc"
@@ -392,4 +403,5 @@ sealey-ak693:
     - Metric and imperial sizes
   watch_out: Pair it with a breaker bar for seized wheel nuts. The ratchet isn't designed for that.
   search: Sealey AK693 socket set
+  asin: "B000NW2GKW"
   link: ""
