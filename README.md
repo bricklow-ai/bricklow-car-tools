@@ -1,8 +1,8 @@
 # Bricklow Car Tools
 
-Honest, research-based car tool buying guides for UK DIYers and mobile mechanics. A **Bricklow AI** site.
+Honest, research-based car tool buying guides for UK DIYers and mobile mechanics. A site from **The Bricklow Studio**.
 
-Live site (once GitHub Pages is switched on): https://chrisroberttaylor1984.github.io/bricklow-car-tools/
+Live site: https://bricklow-ai.github.io/bricklow-car-tools/
 
 The site is built with Jekyll, which GitHub Pages runs for you automatically. There's nothing to install. Edit a file on GitHub, save it, and the site updates itself within a couple of minutes.
 
